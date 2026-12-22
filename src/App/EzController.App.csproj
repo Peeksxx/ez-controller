@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>EZ-Controller</AssemblyName>
+    <ApplicationIcon>../../build/icon.ico</ApplicationIcon>
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/EzController.Core.csproj" />
+    <EmbeddedResource Include="../../build/icon.ico" LogicalName="icon.ico" />
+    <EmbeddedResource Include="../../build/logo.svg" LogicalName="logo.svg" />
+  </ItemGroup>
+</Project>
